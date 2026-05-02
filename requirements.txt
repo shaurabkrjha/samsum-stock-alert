@@ -1,0 +1,3 @@
+# Koi bhi third-party library install nahi karni!
+# Pure Python 3.8+ standard library use hoti hai:
+# urllib, json, csv, threading, time, io
